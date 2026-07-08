@@ -1,0 +1,54 @@
+[
+  {
+    "can_take_external_actions": false,
+    "forks": 2083,
+    "has_docs": true,
+    "has_website": false,
+    "license": "MIT",
+    "name": "codebase-memory-mcp",
+    "open_issues": 204,
+    "pushed_at": "2026-07-07T22:15:11Z",
+    "requires_account": false,
+    "stars": 28008,
+    "workflow_fit": 12
+  },
+  {
+    "can_take_external_actions": false,
+    "forks": 4029,
+    "has_docs": true,
+    "has_website": true,
+    "license": "AGPL-3.0",
+    "name": "OpenMontage",
+    "open_issues": 140,
+    "pushed_at": "2026-07-07T05:49:53Z",
+    "requires_account": false,
+    "stars": 35018,
+    "workflow_fit": 10
+  },
+  {
+    "can_take_external_actions": true,
+    "forks": 4238,
+    "has_docs": true,
+    "has_website": false,
+    "license": "MIT",
+    "name": "Agent-Reach",
+    "open_issues": 137,
+    "pushed_at": "2026-07-03T06:57:59Z",
+    "requires_account": true,
+    "stars": 52696,
+    "workflow_fit": 11
+  },
+  {
+    "can_take_external_actions": false,
+    "forks": 200,
+    "has_docs": false,
+    "has_website": false,
+    "license": "",
+    "name": "example-stale-ai-demo",
+    "open_issues": 300,
+    "pushed_at": "2025-01-01T00:00:00Z",
+    "requires_account": true,
+    "stars": 9000,
+    "workflow_fit": 4
+  }
+]
