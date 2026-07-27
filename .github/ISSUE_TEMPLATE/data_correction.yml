@@ -1,0 +1,42 @@
+name: Dataset correction
+description: Report stale or incorrect public evidence in the generated snapshot.
+title: "data: "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Evidence field
+      options:
+        - Repository availability
+        - Stars or activity
+        - CI evidence
+        - Test evidence
+        - Release evidence
+        - Project page
+        - License posture
+        - Theme classification
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence
+      description: Provide a direct URL and explain what changed. Do not include credentials or private data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I have not included private data, credentials, or copied source code.
+          required: true

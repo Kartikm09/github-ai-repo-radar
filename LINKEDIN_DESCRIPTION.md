@@ -1,23 +1,21 @@
-# LinkedIn Description
+# LinkedIn Project Copy
 
-## Short Featured Description
+## Featured Description
 
-Built `github-ai-repo-radar`, a Python-based portfolio project that demonstrates evidence-based due diligence for open-source ai repositories before trying, watching, or avoiding them.
+Built a reproducible Python research pipeline that discovers and verifies 100 emerging AI agent, evaluation, legal AI, and automation repositories using public GitHub evidence, transparent scoring, clean-room adaptation notes, and an interactive dashboard.
 
 ## Project Description
 
-GitHub AI Repo Radar is a recruiter-friendly proof-of-work repository focused on practical AI
-agent workflows, evidence handling, and safety boundaries. It includes runnable
-scripts, synthetic examples, tests, and documentation so reviewers can inspect the
-engineering thinking instead of only reading a concept note.
+I designed `github-ai-repo-radar` as an independent open-source due-diligence project. It runs 25 documented GitHub searches, filters projects to a defined 100-500-star and recent-activity band, verifies public signals such as tests, Actions history, releases, licensing, and project-page availability, and generates JSON, CSV, Markdown, and dashboard outputs. The methodology explicitly separates public evidence from unverified functional claims and never executes discovered repositories.
 
 ## Resume Bullet
 
-- Built `github-ai-repo-radar`, a local Python toolkit for evidence-based due diligence for open-source ai repositories before trying, watching, or avoiding them., with structured
-  sample data, scoring logic, documentation, and unit tests.
+- Built a Python/GitHub REST API research pipeline that deduplicated nearly 900 relevant candidates and produced a validated 100-repository evidence dataset, transparent ranking model, clean-room adaptation report, automated tests, CI, and an accessible static dashboard.
 
-## Application Answer
+## Interview Explanation
 
-I created this repository to show how I turn AI tooling research into practical,
-testable systems. The repo is intentionally local-first and uses synthetic/public
-examples so it is safe to review publicly.
+I wanted a safer and more defensible way to decide what an emerging repository actually proves. I treated CI, releases, tests, licensing, and live project pages as point-in-time evidence, not guarantees. The implementation records uncertainty, blocks metadata-only entries from the final catalogue, and marks unclear licenses as do-not-copy. This demonstrates research automation, evaluation design, QA, frontend presentation, and responsible open-source review in one inspectable workflow.
+
+## Skills
+
+Python · GitHub REST API · AI Evaluation · Open-Source Due Diligence · Data Validation · Technical Documentation · CI/CD · Accessible Frontend
