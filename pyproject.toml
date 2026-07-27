@@ -4,14 +4,20 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "github-ai-repo-radar"
-version = "0.1.0"
-description = "Evidence-based due diligence for open-source AI repositories before trying, watching, or avoiding them."
+version = "0.2.0"
+description = "Reproducible evidence radar for emerging AI agent, evaluation, legal AI, and automation repositories."
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [{name = "Kartik Mishra"}]
 keywords = ["ai-agents", "evaluation", "automation", "github-portfolio", "python"]
 dependencies = []
+
+[project.scripts]
+repo-radar-score = "github_ai_repo_radar.cli:score_main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 [tool.setuptools.packages.find]
 where = ["."]
